@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weekly Literature Reader"
+  short_description: "Two-stage peer-level Chinese paper reading with 1-page PPT card and cropped figures"
+  default_prompt: "Use $weekly-literature-reader to read the full paper and inspect its key figures, then walk me through its storyline, physics/design tradeoffs, and key figure details at a peer optics/photonics level (Stage 1 in chat). Wait for my follow-up before generating the 1-page PPT summary card, timed speaking cues, and cropped figures."
